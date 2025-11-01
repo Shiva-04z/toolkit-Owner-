@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<device-admin xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-policies>
+        <limit-password />
+        <watch-login />
+        <reset-password />
+        <force-lock />
+        <wipe-data />
+        <expire-password />
+        <encrypted-storage />
+        <disable-camera />
+        <disable-keyguard-features />
+
+        <!-- Additional policies for device owner -->
+        <set-global-proxy />
+        <set-restrictions-provider />
+        <set-user-restrictions />
+        <set-default-apps />
+        <set-application-restrictions />
+        <set-application-hidden />
+        <set-uninstall-blocked />
+        <set-permission-policy />
+        <set-package-restrictions />
+        <set-preferred-activities />
+        <set-keep-uninstalled-packages />
+    </uses-policies>
+</device-admin>

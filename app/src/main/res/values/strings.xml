@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">toolkit</string>
+    <string name="admin_description">device admin description</string>
+</resources>
